@@ -1,0 +1,24 @@
+# ExpoOC
+
+> ExpoOC is an events directory for expos, trade shows, markets and community
+> events across Orange County, California. It is operated by Business Expo
+> Center in Anaheim, CA.
+
+## About
+
+- Site: https://expooc.com/
+- Operator: Business Expo Center, 1985 S Santa Cruz St, Anaheim, CA 92805
+- Operator site: https://www.businessexpocenter.com/
+- Coverage: Anaheim, Irvine, Santa Ana, Costa Mesa, Orange, Huntington Beach,
+  Buena Park, Fullerton and the rest of Orange County.
+
+## Pages
+
+- [Home / event directory](https://expooc.com/): searchable list of upcoming
+  Orange County expos and events, with category and date filters and a map of
+  venues.
+
+## Listing an event
+
+Organizers can list an event, exhibit, or book venue space through Business
+Expo Center: https://www.businessexpocenter.com/
